@@ -22,7 +22,7 @@ Rangs, MMR et statistiques de tous les joueurs de ta partie Rocket League, affic
 | Ctrl + F9 | Garder les panneaux affichés |
 | Ctrl + F10 | Déplacer les panneaux à la souris, puis les fixer |
 
-Le bilan des victoires et défaites se voit aussi à l'accueil du jeu et en entraînement.
+Le bilan des victoires et défaites se voit aussi à l'accueil du jeu, en entraînement et sur l'écran de fin de partie. Tous les réglages sont retenus d'un lancement à l'autre.
 
 ## Ce que fait le programme
 
