@@ -1,0 +1,18 @@
+RL Overlay contient des éléments d'autres auteurs, chacun sous sa licence.
+
+rl-rank-overlay 1.1.3, non modifié
+  https://github.com/HilsenFar/rl-rank-overlay
+  PolyForm Noncommercial 1.0.0 : usage non commercial seulement.
+  Texte complet : licences/rl-rank-overlay.txt
+
+Node.js (node.exe), non modifié
+  https://nodejs.org
+  Licence MIT, et licences de ses composants :
+  https://github.com/nodejs/node/blob/main/LICENSE
+
+Table des titres de joueur (rocketleagueapi/items)
+  https://github.com/rocketleagueapi/items
+  LGPL-3.0
+
+Logos de rang : propriété d'Epic Games / Psyonix, usage personnel non commercial.
+Outil non officiel, sans lien avec Epic Games ni Psyonix.
